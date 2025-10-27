@@ -8,7 +8,7 @@
       "name": "Combo Quán ăn",
       "description": "1 Thùng 3000 đôi",
       "price": 1800000,
-      "image": "/src/assets/images/Gamepad.png",
+      "image": "images/Gamepad.png",
       "quantity": 3
     },
     {
@@ -17,7 +17,7 @@
       "name": "Combo",
       "description": "1 Thùng 300 đôi",
       "price": 180000,
-      "image": "/src/assets/images/Gamepad.png",
+      "image": "images/Gamepad.png",
       "quantity": 2
     },
     {
@@ -26,7 +26,7 @@
       "name": "Combo",
       "description": "1 Thùng 1000 đôi",
       "price": 600000,
-      "image": "/src/assets/images/Donut.png",
+      "image": "images/Donut.png",
       "quantity": 1
     }
   ]
