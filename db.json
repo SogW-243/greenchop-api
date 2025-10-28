@@ -1,6 +1,4 @@
 {
-  "products": [],
-  "articles": [],
   "cart": [
     {
       "id": "cbf4",
@@ -29,5 +27,7 @@
       "image": "images/Donut.png",
       "quantity": 1
     }
-  ]
+  ],
+  "products": [],
+  "articles": []
 }
